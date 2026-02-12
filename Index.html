@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ricco Andijon</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.hero {
+    height: 400px;
+    background: url("banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.contact {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+
+.contact button {
+    background: #111;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Ricco Andijon</h1>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#products">Mahsulotlar</a>
+        <a href="#contact">Ulanish</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    
+</section>
+
+<section class="section" id="products">
+    <h2>Mahsulotlar</h2>
+    <div class="products">
+        <div class="product">
+            <img src="kiyim1.jpg" alt="Mahsulot 1">
+            <h3>Mahsulot nomi 1</h3>
+            <p>Qisqa tavsif</p>
+        </div>
+
+        <div class="product">
+            <img src="oyoq2.jpg" alt="Mahsulot 2">
+            <h3>Mahsulot nomi 2</h3>
+            <p>Qisqa tavsif</p>
+        </div>
+
+        <div class="product">
+            <img src="kiyim3.jpg" alt="Mahsulot 3">
+            <h3>Mahsulot nomi 3</h3>
+            <p>Qisqa tavsif</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Ulanish</h2>
+    <div class="contact">
+        <input type="text" id="name" placeholder="Ismingiz">
+        <input type="text" id="phone" placeholder="Telefon raqam">
+        <textarea id="message" placeholder="Xabar"></textarea>
+        <button onclick="sendMessage()">Yuborish</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Ricco Andijon
+</footer>
+
+<script>
+function sendMessage() {
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var message = document.getElementById("message").value;
+
+    var token = "8230905981:AAFg6xe6kufkImd5tDWv0VGNgXrFw7kg0a4";
+    var chat_id = "8327309010";
+
+    var text = "Yangi buyurtma:%0AIsm: " + name +
+               "%0ATelefon: " + phone +
+               "%0AXabar: " + message;
+
+    var url = "https://api.telegram.org/bot" + token +
+              "/sendMessage?chat_id=" + chat_id +
+              "&text=" + text;
+
+    fetch(url)
+.then(() => {
+    alert("Yuborildi");
+    document.getElementById("contactForm").reset();
+})
+
+}
+</script>
+
+</body>
+  </html><!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ricco Andijon</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.hero {
+    height: 400px;
+    background: url("banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.contact {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+
+.contact button {
+    background: #111;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Ricco Andijon</h1>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#products">Mahsulotlar</a>
+        <a href="#contact">Ulanish</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    
+</section>
+
+<section class="section" id="products">
+    <h2>Mahsulotlar</h2>
+    <div class="products">
+        <div class="product">
+            <img src="kiyim1.jpg" alt="Mahsulot 1">
+            <h3>Mahsulot nomi 1</h3>
+            <p>Qisqa tavsif</p>
+        </div>
+
+        <div class="product">
+            <img src="oyoq2.jpg" alt="Mahsulot 2">
+            <h3>Mahsulot nomi 2</h3>
+            <p>Qisqa tavsif</p>
+        </div>
+
+        <div class="product">
+            <img src="kiyim3.jpg" alt="Mahsulot 3">
+            <h3>Mahsulot nomi 3</h3>
+            <p>Qisqa tavsif</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Ulanish</h2>
+    <div class="contact">
+        <input type="text" id="name" placeholder="Ismingiz">
+        <input type="text" id="phone" placeholder="Telefon raqam">
+        <textarea id="message" placeholder="Xabar"></textarea>
+        <button onclick="sendMessage()">Yuborish</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Ricco Andijon
+</footer>
+
+<script>
+function sendMessage() {
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var message = document.getElementById("message").value;
+
+    var token = "8230905981:AAFg6xe6kufkImd5tDWv0VGNgXrFw7kg0a4";
+    var chat_id = "8327309010";
+
+    var text = "Yangi buyurtma:%0AIsm: " + name +
+               "%0ATelefon: " + phone +
+               "%0AXabar: " + message;
+
+    var url = "https://api.telegram.org/bot" + token +
+              "/sendMessage?chat_id=" + chat_id +
+              "&text=" + text;
+
+    fetch(url)
+.then(() => {
+    alert("Yuborildi");
+    document.getElementById("contactForm").reset();
+})
+
+}
+</script>
+
+</body>
+</html>
